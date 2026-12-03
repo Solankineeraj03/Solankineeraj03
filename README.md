@@ -1,6 +1,7 @@
 # Hi there, I'm Neeraj Solanki 👋
 
-**Machine Learning Engineer | Researcher | M.S. CS @ UIC (2024–2026)**  
+**ML Systems Engineer | Former Qualcomm AI Intern | M.S. in Computer Science, UIC**
+
 Federated Learning • LLMs • Cloud-Native Systems • MLOps  
 
 [Email](mailto:neerajsolanki2000@gmail.com) • [LinkedIn](https://www.linkedin.com/in/neeraj-solanki-8266211a6) • [GitHub](https://github.com/Solankineeraj03)
@@ -16,24 +17,26 @@ When I’m not working on models or systems, you’ll probably find me on the cr
 
 ## 💼 Experience
 
-### University of Illinois at Chicago — *Machine Learning Researcher*  
-*Sep 2024 – Present, Chicago, IL*  
-- Designed **federated learning frameworks** with efficient updates (MSB–LSB, adaptive gradient freezing), cutting overhead by **80%**.  
-- Implemented **early-exit neural architectures** for adaptive inference on edge devices, improving energy efficiency while maintaining accuracy.  
-- Researched and deployed **Weightless Neural Networks (WNNs)** for healthcare and biosignal processing.  
-- Built **active learning modules** with uncertainty sampling, accelerating convergence under limited labels.  
+### Qualcomm — *AI Intern, Cloud AI / Data Center AI*
 
-### Deloitte USI — *Machine Learning Engineer*  
-*Jan 2022 – Jul 2024, Mumbai, India*  
-- Designed and deployed **anomaly detection models** (Random Forest, Isolation Forest, Transformers) with **97% precision** in production.  
-- Built scalable **real-time ML pipelines** for log and behavior analytics, integrating **30+ data sources** and cutting latency by **40%**.  
-- Applied **AI-driven threat modeling and root-cause analysis** aligned with MITRE ATT&CK for improved fraud/security insights.  
+*May 2026 – Aug 2026, Santa Clara, CA*
 
-### Happiest Minds — *Machine Learning Intern*  
-*Mar 2021 – Jun 2022, Mumbai, India*  
-- Developed and deployed **ML models for anomaly detection and predictive analytics**, boosting reliability by **30%**.  
-- Built scalable **data pipelines and feature engineering workflows**, reducing model training time by **25%**.  
-- Integrated models into production with **REST APIs and Docker** for seamless scalability.  
+- Built Python workflows to export, compile, and validate PyTorch models on Cloud AI 100 with ONNX and QEfficient. The workflows reduced model onboarding time by **41–52%** and added repeatable numerical parity checks.
+- Trained a **547.6M-parameter video diffusion transformer** on **179K clips** with distributed PyTorch across four H100 GPUs. Optical-flow consistency improved by **19.9%**, and Fréchet Video Distance decreased by **12.3%**.
+
+### University of Illinois Chicago — *Graduate Researcher, Efficient Computing & ML Systems*
+
+*Aug 2024 – Nov 2026, Chicago, IL*
+
+- Developed resource-aware sensing and inference methods using early exits, quantization, and signal processing. Across 32-, 8-, and 4-bit networks, modeled 4-bit inference power was **87.5% below** the 32-bit baseline.
+- Automated **1,200 parameter sweeps** with Python, NumPy, and SciPy. Versioned HDF5 results and added failed-run recovery, cutting result preparation from **6 hours to 45 minutes per batch**.
+
+### Deloitte USI — *Machine Learning Engineer, Cybersecurity Analytics*
+
+*Jul 2022 – Jul 2024, Mumbai, India*
+
+- Built Python and SQL pipelines processing **5M+ security incidents per month**. Trained and evaluated XGBoost models with scikit-learn, improving detection precision by **20%** and reducing scoring latency by **40%**.
+- Standardized preprocessing and model-serving interfaces, added **90 regression checks** and CI release gates, and collaborated with analysts on root-cause analysis and data contracts.
 
 ---
 
@@ -54,7 +57,7 @@ When I’m not working on models or systems, you’ll probably find me on the cr
 ---
 
 ## 🎓 Education
-- **University of Illinois at Chicago** — M.S. in Computer Science *(2024–2026)*  
+- **University of Illinois Chicago** — M.S. in Computer Science *(Nov 2026)*  
 - **MIT - World Peace University, Pune** — B.Tech in Computer Engineering *(2018–2022, CGPA: 8.86)*  
 
 ---
